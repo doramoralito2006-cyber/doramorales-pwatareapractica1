@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Diseño responsivo</title>
+        <meta charset="UTF-8" />
+        <style type="text/css">
+            body {
+                background-color: #e3aaaa;
+                font-family: Arial, sans-serif;
+                color: #912525;
+                margin: 10px;
+                padding: 0;
+            }
+            h1 {
+                color: #502c2c;
+                font-size: 40px;
+                text-align: center;
+                margin-top: 20px;
+            }
+            nav {
+                    background-color: #e18080;
+                    overflow: hidden;
+                }
+                nav a {
+                    float: left;
+                    display: block;
+                    color: white;
+                    text-align: center;
+                    padding: 14px 20px;
+                    text-decoration: none;
+                }
+                nav a:hover {
+                background-color: #ffd8d8;
+                }
+                nav a:active {
+                background-color:#b35353;
+                color: rgb(85, 0, 0);
+                }
+                .container {
+                max-width: 1000px;
+                margin: 0 auto;
+                padding: 20px;
+                }
+                .menu-toggle {
+                    display: none;
+                }
+                .hamburger {
+                    display: none;
+                    font-size: 30px;
+                    cursor: pointer;
+                    padding: 14px 20px;
+                    color: white;
+                }
+                @media screen and (max-width: 768px) {
+                    nav a {
+                        float: none;
+                        display: none;
+                        width: 100%;
+                        text-align: left;
+                        border-top: 1px solid #d8a8a8;
+                    }
+                    .hamburger {
+                        display: block;
+                        background-color: #e18080;
+                    }
+                    .menu-toggle:checked + .hamburger + nav a {
+                        display: block;
+                    }
+                    h1 {
+                        font-size: 30px;
+                    }
+                    .container {
+                        padding: 10px;
+                    }
+                }
+        </style>
+    </head>
+    <body>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+        <label for="menu-toggle" class="hamburger">☰ Menú</label>
+        <nav>
+            <a href="#biografia">Biografía</a>
+            <a href="#estudios">Estudios</a>
+            <a href="#hobbies">Pasatiempos</a>
+            <a href="https://www.facebook.com" target="_blank">Facebook</a>
+            <a href="https://www.instagram.com" target="_blank">Instagram</a>
+        </nav>
+        <div class="container">
+            <h1 id="biografia">Mi biografía</h1>
+            <p>Mi nombre es Dora Abigail Morales, tengo 19 años y soy de Guayaquil, Ecuador.
+            Siempre me ha dado curiosidad las artes visuales, narrativa gráfica y cómo funcionan
+            los artefactos tecnológicos.</p>
+            <h2 id="estudios">Estudios</h2>
+            <p>Actualmente estoy estudiando Ingeniería en Sistemas Inteligentes en la UBE
+            (Universidad Bolivariana del Ecuador), donde estoy desarrollando nuevas habilidades en
+            ilustración digital, teoría del color en publicidades, entre otros.</p>
+            <h2 id="hobbies">Pasatiempos</h2>
+            <p>En mi tiempo libre disfruto profundamente de leer cómics (particularmente los de fantasía
+            y ciencia ficción), así como de dibujar por placer,
+            experimentando con diversos estilos y técnicas. Otro de mis grandes pasatiempos es la
+            música: me encanta explorar sonidos que van desde los clásicos de los años 80 hasta la
+            música actual, según el momento y el estado de ánimo.</p>
+            <p>Mi objetivo es seguir creciendo como artista, trabajando en lo que me gusta.</p>
+            <Center><img src="https://www.fcme.com.ec/wp-content/uploads/logo-UBE-horizontal.png" width="400" alt="Logo UBE"></Center>
+        </div>
+    </body>
+</html>

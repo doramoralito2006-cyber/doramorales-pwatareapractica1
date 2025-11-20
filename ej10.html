@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Diseño de página completa</title>
+        <meta charset="UTF-8" />
+        <style type="text/css">
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fceeee;
+            color: #333;
+        }
+        header {
+            background-color: #912525;
+            color: white;
+            padding: 8px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 30px;
+        }
+        nav {
+            background-color: #e18080;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        nav a {
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            display: block;
+        }
+        nav a:hover {
+            background-color: #ffd8d8;
+        }
+        nav a:active {
+            background-color: #b35353;
+        }
+        .contenedor {
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            gap: 10px;
+            padding: 10px;
+        }
+        main {
+            background-color: #fff5f5;
+            padding: 5px;
+            border-radius: 10px;
+        }
+        aside {
+            background-color: #ffe1e1;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        footer {
+            background-color: #912525;
+            color: white;
+            text-align: center;
+            padding: 2px;
+            margin-top: 2px;
+        }
+        h2 {
+            color: #912525;
+        }
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+        .galeria a img {
+            width: 150px;
+            height: auto;
+            border: 3px solid #912525;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .galeria a img:hover {
+            transform: scale(1.05);
+        }
+        .popup {
+            display: none;
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background-color: rgba(0,0,0,0.8);
+            z-index: 999;
+            text-align: center;
+        }
+        .popup:target {
+            display: block;
+        }
+        .popup img {
+            margin-top: 5%;
+            max-width: 90%;
+            max-height: 80%;
+            border: 5px solid white;
+        }
+        .popup .close {
+            position: absolute;
+            top: 20px;
+            right: 40px;
+            font-size: 30px;
+            color: white;
+            text-decoration: none;
+        }
+        @media (max-width: 768px) {
+            .contenedor {
+                grid-template-columns: 1fr;
+            }
+            nav {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Biografía de Dora Abigail Morales</h1>
+        <p>Estudiante de Ingeniería en Sistemas Inteligentes</p>
+    </header>
+    <nav>
+        <a href="#biografia">Biografía</a>
+        <a href="#estudios">Estudios</a>
+        <a href="#hobbies">Pasatiempos</a>
+        <a href="#galeria">Galería</a>
+    </nav>
+    <div class="contenedor">
+        <main>
+            <section id="biografia">
+                <h2>Biografía</h2>
+                <p>Mi nombre es Dora Abigail Morales, tengo 19 años y soy de Guayaquil, Ecuador.
+                Siempre me ha dado curiosidad las artes visuales, narrativa gráfica y cómo funcionan
+                los artefactos tecnológicos.</p>
+            </section>
+            <section id="estudios">
+                <h2>Estudios</h2>
+                <p>Actualmente estoy estudiando Ingeniería en Sistemas Inteligentes en la UBE
+                (Universidad Bolivariana del Ecuador), donde estoy desarrollando nuevas habilidades en
+                ilustración digital, teoría del color en publicidades, entre otros.</p>
+            </section>
+            <section id="hobbies">
+                <h2>Pasatiempos</h2>
+                <p>En mi tiempo libre disfruto profundamente de leer webcomics (particularmente los de fantasía
+                y ciencia ficción), así como de dibujar por placer,
+                experimentando con diversos estilos y técnicas. Otro de mis grandes pasatiempos es la
+                música: me encanta explorar sonidos que van desde los clásicos de los años 80 hasta la
+                música actual, según el momento y el estado de ánimo.</p>
+                <p>Mi objetivo es seguir creciendo como artista, trabajando en lo que me gusta.</p>
+            </section>
+            <section id="galeria">
+                <h2>Galería de pasatiempos</h2>
+            <div class="galeria">
+                <a href="#img1"><img src="https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iXDVDxydelIw/v0/-1x-1.webp" alt="Cómics" /></a>
+                <a href="#img2"><img src="https://universidadeuropea.com/resources/media/images/ilustracion-digital-800x450.original.jpg" alt="Ilustración digital" /></a>
+                <a href="#img3"><img src="https://i.ytimg.com/vi/ne9RrVY3ftI/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDBqYNWwfSteUvnb7xDqQpm9J9w6A" alt="Música retro" /></a>
+            </div>
+            <div id="img1" class="popup">
+                <a href="#" class="close">X</a>
+                <img src="https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iXDVDxydelIw/v0/-1x-1.webp" alt="Cómics">
+            </div>
+            <div id="img2" class="popup">
+                <a href="#" class="close">X</a>
+                <img src="https://universidadeuropea.com/resources/media/images/ilustracion-digital-800x450.original.jpg" alt="Ilustración digital">
+            </div>
+            <div id="img3" class="popup">
+                <a href="#" class="close">X</a>
+                <img src="https://i.ytimg.com/vi/ne9RrVY3ftI/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDBqYNWwfSteUvnb7xDqQpm9J9w6A" alt="Música retro">
+            </div>
+            </section>
+        </main>
+        <aside>
+            <h2>Contacto</h2>
+            <p><strong>Email:</strong> dora.moralesk@email.com</p>
+            <p><strong>Ciudad:</strong> Guayaquil, Ecuador</p>
+            <hr>
+            <h3>Redes Sociales</h3>
+            <ul>
+                <li><a href="https://facebook.com" target="_blank">Facebook</a></li>
+                <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+            </ul>
+            <hr>
+            <img src="https://www.fcme.com.ec/wp-content/uploads/logo-UBE-horizontal.png" width="100%" alt="Logo UBE">
+        </aside>
+    </div>
+    <footer>
+        <p>&copy; 2025 Dora Abigail Morales — Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>

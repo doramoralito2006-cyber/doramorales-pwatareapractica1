@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Formularios básicos</title>
+        <meta charset="UTF-8" />
+    </head>
+    <body>
+        <div style="margin: 0 auto; text-align: center;">
+            <div class="formulario" id="formulario">
+                <h2>Formulario de contacto</h2>
+                <form action="" method="post" onsubmit="alert('Formulario enviado correctamente'); return false;">
+                    <label>Nombre:</label>
+                    <input type="text" placeholder="Ingresar nombre" name="nombre"
+                    size="25" maxlength="50" required><br><br>
+                    <label>Correo electrónico:</label>
+                    <input type="email" value="@" name="correo"
+                    size="30" maxlength="50" required><br><br>
+                    <label>Edad:</label>
+                    <input type="number" placeholder="Ingresar edad" name="edad" min="0"
+                    size="30" maxlength="50" required><br><br>
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </body>
+</html>
